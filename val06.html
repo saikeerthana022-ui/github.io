@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html>
+<head>
+<title>Happy Valentine's Day Bava 💖</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    font-family: Arial, sans-serif;
+    text-align:center;
+    color:white;
+    overflow:hidden;
+}
+
+.container{
+    margin-top:100px;
+    position:relative;
+    z-index:2;
+}
+
+h1{
+    font-size:50px;
+    animation: glow 2s infinite alternate;
+}
+
+p{
+    font-size:22px;
+    margin-top:20px;
+}
+
+.heart{
+    font-size:60px;
+    animation: beat 1s infinite;
+}
+
+/* Floating Hearts */
+.floating-heart{
+    position:absolute;
+    bottom:0;
+    font-size:25px;
+    animation: floatUp linear infinite;
+    opacity:0.8;
+}
+
+button{
+    margin-top:30px;
+    padding:10px 20px;
+    font-size:18px;
+    border:none;
+    border-radius:20px;
+    background:white;
+    color:#ff4d6d;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff4d6d;
+    color:white;
+}
+
+@keyframes beat{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
+
+@keyframes glow{
+    from{text-shadow:0 0 10px white;}
+    to{text-shadow:0 0 20px yellow;}
+}
+
+/* Floating animation */
+@keyframes floatUp{
+    0%{
+        transform: translateY(0) scale(1);
+        opacity:1;
+    }
+    100%{
+        transform: translateY(-800px) scale(1.5);
+        opacity:0;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <div class="heart">❤️</div>
+    <h1>Happy Valentine's Day Bava 💕</h1>
+    <p>Na life lo nuvvu unnav antey chalu 💖<br>
+    Always stay with me forever 💫</p>
+
+    <button onclick="alert('Love You Bava 💖 Forever & Ever!')">
+        Click Me 💌
+    </button>
+</div>
+
+<script>
+// Create floating hearts
+for(let i=0; i<60; i++){
+    let heart = document.createElement("div");
+    heart.className = "floating-heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random()*100 + "vw";
+    heart.style.fontSize = (20 + Math.random()*30) + "px";
+    heart.style.animationDuration = (4 + Math.random()*4) + "s";
+    heart.style.color = `hsl(${Math.random()*350},100%,75%)`;
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
+</body>
+</html>
